@@ -1,0 +1,534 @@
+/*Cuerpo de la pagina*/
+body {
+  background-color: #f4d9b6bb;
+  padding: 0;
+}
+
+
+/*inicio*/
+.Landing-page .Logo img{
+  width: 150px;
+  height: 100px;
+}
+
+/*logo*/
+.Banner {
+  display: flex;
+  align-items: center; 
+  justify-content: space-between;
+  padding: 0 40px;
+  background-color: #f3d7b8;
+  height: 100px;
+  border-bottom: 2px solid #5a2e1a;
+}
+/*menu de navegacion*/
+.Menu {
+  display: flex;
+  gap: 200px;
+  align-items: center;
+}
+
+
+a{
+  text-decoration: none;
+  color: #000;
+  font-weight: 500;
+  padding: 8px 14px;
+  transition: background-color 0.3s ease;
+}
+
+/*titulo y subtitulo*/
+.Landing-page .Name {
+  font-family: "Allura", cursive;
+  font-weight: 400;
+  font-style: normal;
+  text-align: center;
+}
+
+.SeccionBienvenida {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 40px;
+  padding: 60px 80px;
+  background-color: #f4d9b6;
+  flex-wrap: wrap;
+}
+
+.SeccionBienvenida {
+  background: linear-gradient(to right, #f6d8b5bc, #fff4e631);
+}
+
+.SeccionBienvenida {
+  animation: animacion 1s ease-in-out;
+}
+
+@keyframes animacion {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.bton-pan {
+  margin-top: 20px;
+  display: inline-block;
+  background-color: #a64c28;
+  color: #fff;
+  padding: 14px 28px;
+  border-radius: 30px;
+  text-decoration: none;
+  font-weight: bold;
+  font-size: 16px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+  transition: background 0.3s ease;
+}
+
+.bton-pan:hover {
+  background-color: #80361e;
+}
+
+
+.Bienvenido {
+  max-width: 50%;
+  flex: 1;
+}
+
+.Bienvenido h2 {
+  font-size: 48px;
+  font-weight: bold;
+  color: #5a2e1a;
+  margin-bottom: 20px;
+  line-height: 1.2;
+}
+
+.Bienvenido p {
+  font-size: 20px;
+  color: #3e1f0d;
+  line-height: 1.8;
+}
+
+
+.Fondo {
+  flex: 1;
+  max-width: 50%;
+  display: flex;
+  justify-content: center;
+}
+
+.Fondo .Pan {
+  filter: drop-shadow(1px 1px 20px #000);
+  width: 280px;
+  height: 300px;
+  object-fit: contain;
+}
+
+.Landing-page .Fondo .Pan {
+  filter: drop-shadow(1px 1px 20px #000);
+  width: 280px;
+  height: 300px;
+}
+
+
+.Fondo .Pan { 
+  bottom: 0;
+  width: 350px;
+  height: auto;
+  filter: drop-shadow(0 8px 20px rgba(0,0,0,0.4));
+  transition: transform 0.3s ease;
+}
+/*animacion del pan*/
+.Fondo .Pan:hover {
+  transform: scale(1.05);
+}
+
+/*seccion de productos*/
+.titulo-productos, .Titulo_sobre_N, .Titulo_Contacto {
+  grid-column: 1 / -1; /* el título ocupa toda la fila del grid */
+  text-align: center;
+  font-size: 36px;
+  font-weight: bold;
+  color: #5a2e1a;
+  margin-bottom: 20px;
+}
+
+
+.Productos {
+  margin-top: 100px;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 130px;
+  padding: 60px 80px;
+  background-color: #fff4e6;
+  justify-items: center;
+}
+
+/*tarjetas*/
+.Tarjeta-Producto {
+  background-color: #f7e8d6;
+  border-radius: 20px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+  padding: 20px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
+.Tarjeta-Producto:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 12px 30px rgba(0,0,0,0.15);
+}
+
+.Tarjeta-Producto img {
+  width: 100%;
+  max-height: 180px;
+  object-fit: cover;
+  border-radius: 15px;
+  margin-bottom: 20px;
+}
+
+.Nombre {
+  font-size: 22px;
+  color: #5a2e1a;
+  margin-bottom: 10px;
+  font-weight: 700;
+}
+
+.Precio {
+  font-size: 18px;
+  color: #a64c28;
+  margin-bottom: 15px;
+  font-weight: 600;
+}
+
+.Descripcion {
+  font-size: 16px;
+  color: #3e1f0d;
+  line-height: 1.5;
+}
+
+
+/*contactenos*/
+
+.contacto-contenedor {
+    display: flex;
+    justify-content: space-between;
+    gap: 3rem;
+    background-color: var(--background-color, #f4d9b6);
+    padding: 4rem 2rem;
+    border-radius: 12px;
+    margin: 4rem auto;
+    max-width: 1100px;
+    box-shadow: 0 8px 24px rgba(0,0,0,0.1);
+    color: var(--text-color, #333);
+}
+
+
+.formulario, .informacion {
+    flex: 1;
+}
+
+.formulario h2, .informacion h2 {
+    font-size: 40px;
+    background: linear-gradient(90deg, #C1875D, #F3C18F);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.formulario form {
+    display: flex;
+    flex-direction: column;
+}
+
+.formulario input, .formulario textarea {
+    padding: 0.8rem;
+    margin-bottom: 1rem;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    font-size: 1rem;
+    background: #fdfdfd;
+}
+
+.formulario textarea {
+    resize: vertical;
+    min-height: 100px;
+}
+
+.formulario button {
+    background-color: var(--primary-color, #a0522d);
+    color: #fceee3;
+    padding: 0.8rem;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+
+.formulario button:hover {
+    background-color: #8b4513;
+}
+
+.informacion h3 {
+    margin-top: 1rem;
+    color: var(--primary-color, #a0522d);
+}
+
+.informacion p {
+    margin-bottom: 1rem;
+}
+
+
+
+
+
+
+
+/*sobre nsotros*/
+.Sobre_nosotros{
+  padding: 300px;
+  background-color: #f4d9b6;
+  margin: 0 auto; /* Centra horizontalmente */
+  text-align: center;
+  border-bottom: 2px solid #5a2e1a;/*linea*/
+}
+
+.Sobre_nosotros {
+  position: relative;
+  z-index: 0; /* Necesario para que el ::before esté detrás */
+  overflow: hidden;
+}
+
+.Sobre_nosotros::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-image: url(IMAGENES/FONDO/Fondo-SB.png);
+  background-size: cover;
+  background-position: center;
+  opacity: 0.4; /* Nivel de transparencia */
+  z-index: -1;
+}
+
+.Sobre_nosotros p {
+  width: 100%;
+  height: auto;
+  color: #090909;
+  font-size: 25px;
+  font-family: Georgia, 'Times New Roman', Times, serif;
+}
+
+
+
+
+
+
+/*pie de pagina*/
+.footer {
+  margin-top: 50px;
+  background-color: #5a2e1a;
+  color: #fceee3;
+  padding: 40px 60px 20px;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+.footer-content {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 40px;
+  margin-bottom: 20px;
+}
+
+.footer-logo h3 {
+  font-size: 24px;
+  margin-bottom: 10px;
+  color: #fbe2c5;
+}
+
+.footer-logo p {
+  font-size: 14px;
+  max-width: 250px;
+}
+
+.footer-links h4,
+.footer-social h4 {
+  font-size: 18px;
+  margin-bottom: 10px;
+  color: #fbe2c5;
+}
+
+.footer-links ul {
+  list-style: none;
+  padding: 0;
+}
+
+.footer-links ul li {
+  margin-bottom: 8px;
+}
+
+.footer-links ul li a {
+  color: #fceee3;
+  text-decoration: none;
+  font-size: 14px;
+  transition: color 0.3s ease;
+}
+
+.footer-links ul li a:hover {
+  color: #ffd7b5;
+}
+
+.social-icons a {
+  font-size: 20px;
+  margin-right: 12px;
+  text-decoration: none;
+  color: #fceee3;
+  transition: color 0.3s ease;
+}
+
+.social-icons a:hover {
+  color: #ffd7b5;
+}
+
+.footer-bottom {
+  text-align: center;
+  font-size: 14px;
+  border-top: 1px solid #8c4c31;
+  padding-top: 15px;
+  color: #f0dbcd;
+}
+
+
+
+
+
+
+/* Dispositivos grandes (escritorios, laptops grandes) */
+@media (min-width: 1025px) {
+  .Menu {
+    gap: 200px;
+  }
+
+  .SeccionBienvenida {
+    flex-wrap: nowrap;
+    padding: 60px 80px;
+  }
+
+  .Bienvenido, .Fondo {
+    max-width: 50%;
+  }
+}
+
+
+/* Tablets (768px - 1024px) */
+@media (max-width: 1024px) {
+  .Menu {
+    gap: 80px;
+    flex-wrap: wrap;
+  }
+
+  .SeccionBienvenida {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: 30px;
+    padding: 40px 40px;
+  }
+
+  .Bienvenido, .Fondo {
+    max-width: 100%;
+  }
+
+  .Bienvenido h2 {
+    font-size: 36px;
+  }
+
+  .Productos {
+    grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+    gap: 60px;
+    padding: 40px 40px;
+  }
+
+  .Sobre_nosotros {
+    padding: 150px 20px;
+  }
+
+  .contacto-contenedor {
+    flex-direction: column;
+    padding: 2rem 1rem;
+  }
+}
+
+
+/* Móviles (hasta 767px) */
+@media (max-width: 767px) {
+  .Banner {
+    flex-direction: column;
+    align-items: center;
+    padding: 10px;
+    height: auto;
+    text-align: center;
+  }
+
+  .Menu {
+    flex-direction: column;
+    gap: 20px;
+    padding: 10px 0;
+  }
+
+  .SeccionBienvenida {
+    padding: 30px 20px;
+  }
+
+  .Bienvenido h2 {
+    font-size: 28px;
+  }
+
+  .Bienvenido p {
+    font-size: 16px;
+  }
+
+  .Fondo .Pan {
+    width: 220px;
+    height: auto;
+  }
+
+  .Productos {
+    grid-template-columns: 1fr;
+    padding: 30px 20px;
+    gap: 40px;
+  }
+
+  .Tarjeta-Producto img {
+    max-height: 140px;
+  }
+
+  .Sobre_nosotros {
+    padding: 100px 20px;
+  }
+
+  .footer-content {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+
+  .footer-links, .footer-social, .footer-logo {
+    width: 100%;
+  }
+
+  .contacto-contenedor {
+    padding: 2rem 1rem;
+  }
+}
+
+
+
+
+
+
+
+
+
